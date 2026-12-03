@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated": "2026-12-02T17:37:22",
+ "generated": "2026-12-03T21:39:37",
  "source": "Yahoo Finance",
  "synthetic": false,
  "profile": "unconstrained",
- "asof": "2026-12-02",
+ "asof": "2026-12-03",
  "label": "Simulated / historical replay \u00b7 not a forecast",
  "files": [
   "calibration.json",
